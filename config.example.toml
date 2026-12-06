@@ -4,10 +4,12 @@ user_name = "boss"
 [brain]
 backend = "ollama"
 url = "http://127.0.0.1:11434"
-model = "qwen3.5:4b"        # also installed: gemma4:e2b
+model = "qwen3:1.7b"        # small, fast local model (~1.4 GB); also try qwen2.5:1.5b
 keep_alive = "10m"          # how long the model stays in VRAM after the last use
 timeout_s = 90
-history_turns = 6
+history_turns = 4
+num_ctx = 2048
+num_batch = 128
 
 [voice]
 hotkey = "ctrl+shift+space"
